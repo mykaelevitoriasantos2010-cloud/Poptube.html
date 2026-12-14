@@ -6,11 +6,10 @@
 
 body {
     background-color: #fad5e3;
+    font-family: 'poppins', sans-serif;
 }
 .video-card {
-  border-radius: 12px;
-  overflow: hidden;
-  background-color: #202020;
+  border-radius: 12px;;
   box-shadow: 0 2px 8px #00000040;
   transition: transform 0.3s ease;
 }
