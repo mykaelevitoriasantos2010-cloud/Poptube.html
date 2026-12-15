@@ -102,3 +102,8 @@ transform: scale(1.03);
   color: white;
   padding: 10px;
 }
+
+.video-card p {
+  color: #cccccc;
+  padding: 0 10px 10px 10px;
+}
