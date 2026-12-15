@@ -40,7 +40,16 @@ header {
   border: none;
   border-radius: 20px;
   background-color: #ff4d8d;
+  cursor: pointer;
 }
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
 
 .video-card {
   border-radius: 12px;;
