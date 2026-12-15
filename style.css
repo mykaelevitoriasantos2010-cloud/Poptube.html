@@ -18,7 +18,15 @@ header {
   box-shadow: 0 2px 5px #dd84a6
 }
 
+.logo h1 {
+  font-family: 'Fredoka' , sans-serif;
+  color: #52d1e2;
+}
 
+.pesquisa {
+  display: flex;
+  gap: 5px;
+}
 
 .video-card {
   border-radius: 12px;;
