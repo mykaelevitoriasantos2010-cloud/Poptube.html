@@ -9,6 +9,14 @@ body {
     font-family: 'Poppins' sans-serifm;
   }
 
+header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
 .video-card {
   border-radius: 12px;;
   box-shadow: 0 2px 8px #00000040;
@@ -18,3 +26,4 @@ body {
 .video-card:hover {
 transform: scale(1.03);
 }
+
