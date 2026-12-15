@@ -53,6 +53,19 @@ header {
   display: flex;
 }
 
+aside {
+  background-color: white;
+  width: 220px;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.menu p {
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
 
 
 .video-card {
