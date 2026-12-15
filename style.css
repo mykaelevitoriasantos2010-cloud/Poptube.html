@@ -49,6 +49,10 @@ header {
   gap: 8px;
 }
 
+.conteudo {
+  display: flex;
+}
+
 
 
 .video-card {
