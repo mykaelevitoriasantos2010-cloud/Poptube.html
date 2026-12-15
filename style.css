@@ -35,6 +35,13 @@ header {
   width: 300px;
 }
 
+.pesquisa button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff4d8d;
+}
+
 .video-card {
   border-radius: 12px;;
   box-shadow: 0 2px 8px #00000040;
