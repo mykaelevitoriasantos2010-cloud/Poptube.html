@@ -14,8 +14,11 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px #dd84a6
 }
+
+
 
 .video-card {
   border-radius: 12px;;
