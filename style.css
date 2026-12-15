@@ -28,6 +28,13 @@ header {
   gap: 5px;
 }
 
+.pesquisa input {
+  padding: 8px;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  width: 300px;
+}
+
 .video-card {
   border-radius: 12px;;
   box-shadow: 0 2px 8px #00000040;
