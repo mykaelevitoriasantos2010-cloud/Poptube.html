@@ -82,7 +82,9 @@ main {
 }
 
 .video-card {
-  border-radius: 12px;;
+  background-color: #202020;
+  border-radius: 12px;
+  overflow: hidden;
   box-shadow: 0 2px 8px #00000040;
   transition: transform 0.3s ease;
 }
@@ -91,3 +93,12 @@ main {
 transform: scale(1.03);
 }
 
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-card h3 {
+  color: white;
+  padding: 10px;
+}
