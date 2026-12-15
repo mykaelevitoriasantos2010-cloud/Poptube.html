@@ -66,7 +66,20 @@ aside {
   cursor: pointer;
 }
 
+.menu p:hover {
+  background-color: #fad5e3;
+}
 
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.videos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
 
 .video-card {
   border-radius: 12px;;
