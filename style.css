@@ -5,9 +5,10 @@
 }
 
 body {
-    background-color: #fad5e3
-    font-family: 'poppins', sans-serif;
-}
+    background-color: #fad5e3;
+    font-family: 'Poppins' sans-serifm;
+  }
+
 .video-card {
   border-radius: 12px;;
   box-shadow: 0 2px 8px #00000040;
